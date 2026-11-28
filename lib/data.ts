@@ -110,6 +110,45 @@ export const MY_STACK = {
 
 export const PROJECTS: IProject[] = [
     {
+        title: 'Noirvayn',
+        slug: 'noirvayn',
+        liveUrl: 'https://noirvayn.vercel.app/',
+        sourceCode: 'https://github.com/adarsh-devx/Backend',
+        year: 2025,
+        description: `
+      Noirvayn is a luxury digital atelier and haute couture e-commerce destination engineered with high-fashion brutalist aesthetics. Designed for curated fashion releases, it blends editorial typography, fluid kinetic transitions, and high-performance shopping experiences.<br/><br/>
+      
+      Key Features:
+      <ul>
+        <li>🏛️ Brutalist Atelier Interface: Editorial typography, high-impact imagery, and bespoke micro-interactions</li>
+        <li>⚡ Kinetic Motion & GSAP: Fluid smooth scrolling, custom cursors, and physics-driven page transitions</li>
+        <li>🛍️ End-to-End E-Commerce: Dynamic cart drawer, promo codes, and checkout flow</li>
+        <li>🚀 Performance Engineered: High-efficiency asset preloading and optimized client-side state</li>
+      </ul>
+      `,
+        role: `
+      Full-Stack Developer & Designer<br/>
+      <ul>
+        <li>🎨 Crafted responsive brutalist fashion UI using React, Tailwind CSS, Motion & GSAP</li>
+        <li>🛒 Engineered interactive cart drawer and seamless product catalog interactions</li>
+        <li>⚙️ Architected full-stack backend integration with Node.js and Express REST APIs</li>
+      </ul>
+      `,
+        techStack: [
+            'React',
+            'TypeScript',
+            'Tailwind CSS',
+            'GSAP',
+            'Motion',
+            'Redux Toolkit',
+            'Node.js',
+            'Express.js',
+        ],
+        thumbnail: '',
+        longThumbnail: '',
+        images: [],
+    },
+    {
         title: 'Nyxi',
         slug: 'nyxi',
         liveUrl: 'https://nyxi-brown.vercel.app/',
@@ -141,42 +180,6 @@ export const PROJECTS: IProject[] = [
             'Tailwind CSS',
             'Chrome Extension API',
             'Vite',
-        ],
-        thumbnail: '',
-        longThumbnail: '',
-        images: [],
-    },
-    {
-        title: 'Kaun Disha Mei',
-        slug: 'kaundishamei',
-        liveUrl: 'https://www.kaundishamei.me/',
-        year: 2025,
-        description: `
-      "दो मुसाफ़िर — दो यार, एक नाव, समुंदर भर के गाने"<br/><br/>
-      An atmospheric, scenic web audio streaming platform created for sea wanderers and roadtrip melodies. Delivers a calming, soulful listening journey with ambient sound effects, active traveler counters, and curated tracks.
-      <br/><br/>
-      Key Features:
-      <ul>
-        <li>🎵 Web Audio Player: Custom playback engine with shuffle, loop, and playlist browsing</li>
-        <li>👥 Real-Time Travelers Count: Live online listener presence tracking ("51 Safar par")</li>
-        <li>🚢 Interactive Soundscapes: Playable ship horn and travel chimes</li>
-        <li>🌊 Glassmorphic Horizon Theme: Immersive oceanic visuals and fluid animations</li>
-      </ul>
-      `,
-        role: `
-      Creator & Frontend Developer<br/>
-      <ul>
-        <li>🎧 Integrated HTML5 Web Audio API for custom soundscapes & audio controls</li>
-        <li>🎨 Designed glassmorphic UI elements and responsive layout with Tailwind CSS</li>
-        <li>⚡ Optimized audio stream caching and dynamic playlist loading</li>
-      </ul>
-      `,
-        techStack: [
-            'React',
-            'Next.js',
-            'Web Audio API',
-            'Tailwind CSS',
-            'Framer Motion',
         ],
         thumbnail: '',
         longThumbnail: '',
